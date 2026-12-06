@@ -1,0 +1,16 @@
+cat << 'EOF' > .gitignore
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Ambiente virtual
+.venv/
+
+# Projeto (chaves e banco vetorial local)
+.env
+chroma_db/
+EOF

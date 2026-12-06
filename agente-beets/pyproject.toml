@@ -1,0 +1,18 @@
+[project]
+name = "agente-beets"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "langchain>=1.5.2",
+    "langchain-chroma>=1.2.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.1",
+    "langchain-google-genai>=4.5.4",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.25",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
