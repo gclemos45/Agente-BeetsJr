@@ -118,11 +118,13 @@ def classificar_intencao(state: EstadoEJ) -> dict[str, Any]:
     )
 
     resultado: ClassificacaoIntencao = structured_llm.invoke(
+    resposta_bruta = structured_llm.invoke(
         [
             SystemMessage(content=_SYSTEM_PROMPT),
             HumanMessage(content=user_prompt),
         ]
     )
+    resultado = ClassificacaoIntencao.model_validate(resposta_bruta)
 
     return {
         "pergunta": pergunta_atual,

@@ -61,11 +61,13 @@ def avaliar_documentos(state: EstadoEJ) -> dict[str, Any]:
     )
 
     resultado: AvaliacaoDocumentos = structured_llm.invoke(
+    resposta_bruta = structured_llm.invoke(
         [
             SystemMessage(content=_SYSTEM_PROMPT),
             HumanMessage(content=user_prompt),
         ]
     )
+    resultado = AvaliacaoDocumentos.model_validate(resposta_bruta)
 
     return {"suficiente": bool(resultado.suficiente)}
 
