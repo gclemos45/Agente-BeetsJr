@@ -117,7 +117,6 @@ def classificar_intencao(state: EstadoEJ) -> dict[str, Any]:
         f"Pergunta atual para classificar:\n{pergunta_atual}"
     )
 
-    resultado: ClassificacaoIntencao = structured_llm.invoke(
     resposta_bruta = structured_llm.invoke(
         [
             SystemMessage(content=_SYSTEM_PROMPT),

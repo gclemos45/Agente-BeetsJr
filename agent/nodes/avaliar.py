@@ -60,7 +60,6 @@ def avaliar_documentos(state: EstadoEJ) -> dict[str, Any]:
         f"Documentos recuperados:\n{trechos_formatados}"
     )
 
-    resultado: AvaliacaoDocumentos = structured_llm.invoke(
     resposta_bruta = structured_llm.invoke(
         [
             SystemMessage(content=_SYSTEM_PROMPT),
