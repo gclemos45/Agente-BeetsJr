@@ -1,7 +1,7 @@
 [project]
 name = "agente-beets"
 version = "0.1.0"
-description = "Add your description here"
+description = "Assistente institucional Memória da EJ (Beets Jr) com LangGraph e ChromaDB"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
@@ -16,3 +16,12 @@ dependencies = [
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
